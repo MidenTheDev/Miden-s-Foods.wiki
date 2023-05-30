@@ -1,4 +1,3 @@
-# Plugin Config 
 See contents below to navigate this page.
 This page primarily serves the purpose of showing you how to add custom foods to the plugins
 
