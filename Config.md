@@ -12,7 +12,7 @@ This page primarily serves the purpose of showing you how to add custom foods to
 | Cooked recipes    |
 
 
-## Adding a food
+# Adding a food
 
 When adding a food using my plugin, you can either add one from scratch by just creating a new field under "Recipes" or modify one of the existing fooditems to match what you want. This guide goes over every detail and step for that first option.
 
@@ -32,7 +32,7 @@ Recipes:
 These 4 properties plus the RECIPE_NAME are the absolute _minimum_ required to add a custom food to the game. 
 **The Id option and RECIPE_NAME _must_ be unique for every food you wish to add.**
 
-### Set your food's Base
+## Set your food's Base
 Once your skeleton is set, you next need to decide on a Base for your food.
 
 There are some properties foods can have that can't be replicated via plugins, such as eating time.
@@ -58,7 +58,7 @@ When setting the base food of a food item, you are also setting the item's textu
 
 
 
-### Set your food's name. 
+## Set your food's name. 
 The name of the food is what the player would see as if they had set the name of an item in an anvil, and is completely separate from the RECIPE_NAME from earlier. This field supports the built-in color codes, a which can be found [here](https://htmlcolorcodes.com/minecraft-color-codes/). Since I want the color to be gold, I will add *&6* before the name of the item *without a space*.
 
 ```
@@ -74,7 +74,7 @@ Recipes:
 
 If you wanted the color to be white and unformatted, like an item from the vanilla game, add an *&f* before your food's name. This will make it have the same look as a vanilla item.
 
-### Set your food's Type
+## Set your food's Type
 
 The "type" field for every custom food represents Recipe Type. This can be set to any of the following values: _Shaped_, _Shapeless_, _Furnace_, _Smoker_, _Campfire_, or _None_.
 
@@ -93,7 +93,7 @@ Recipes:
 
 The "None" option should also be used when you're intending to use a different plugin to handle crafting recipes rather than my plugin, which I honestly recommend doing.
 
-### Set your Hunger Fill and Saturation
+## Set your Hunger Fill and Saturation
 
 Last, we need to set our food's Hunger Fill and Saturation values. Both of these values are numbers ranging from 1-20, but are slightly different. Hunger-Fill represents the amount of hunger the food actually fills on your hunger bar, where 1 is equal to a half of a hunger thing. Bread, which replenishes 2 and a half hunger bars would have a value of 5 here.
 The vanilla values can be found on the minecraft wiki or in the hungervalues.yml file in your plugin's config folder.
@@ -116,7 +116,7 @@ Recipes:
 
 With that, the food is now fully eatable when obtained in game via the command /cf give, and can be obtained after the server is restarted (do not rely on the /cf reload command or the /reload command). This also leaves only one required option left.
 
-### Set your food's ID
+## Set your food's ID
 
 The food's ID is a simple section if you don't intend to set up a resource pack for your server. It can be any number greater than zero and below 2,147,483,647, Java's integer limit.
 
@@ -124,6 +124,6 @@ If you're intending to set up a resource pack, the ID you set here will be used 
 
 I, personally, just set them in order of creation, which means that I'll leave the ID as 1. However, the next food I would add to my config would have an ID of 2.
 
-## Food Properties
+# Food Properties
 
 After your food's skeleton is added, there is a ton of other properties you can add to make your food even more unique. This includes adding Lore, potion effects, and setting commands to run when a food is eaten.
