@@ -58,7 +58,7 @@ When setting the base food of a food item, you are also setting the item's textu
 
 
 
-## Set your food's name. 
+## Set your food's name
 The name of the food is what the player would see as if they had set the name of an item in an anvil, and is completely separate from the RECIPE_NAME from earlier. This field supports the built-in color codes, a which can be found [here](https://htmlcolorcodes.com/minecraft-color-codes/). Since I want the color to be gold, I will add *&6* before the name of the item *without a space*.
 
 ```
