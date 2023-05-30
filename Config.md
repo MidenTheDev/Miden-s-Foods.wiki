@@ -3,7 +3,7 @@ This page primarily serves the purpose of showing you how to add custom foods to
 
 | Contents          |
 | ------------------|
-| Adding a food     |
+| [Adding a food](https://github.com/MidenTheDev/Miden-s-Foods/wiki/Config#adding-a-food)     |
 | Food properties   |
 | Food events       |
 | Add a recipe      |
