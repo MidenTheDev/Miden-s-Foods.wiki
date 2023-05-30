@@ -4,7 +4,7 @@ This page primarily serves the purpose of showing you how to add custom foods to
 | Contents          |
 | ------------------|
 | [Adding a food](https://github.com/MidenTheDev/Miden-s-Foods/wiki/Config#adding-a-food)     |
-| Food properties   |
+| [Food Properties](https://github.com/MidenTheDev/Miden-s-Foods/wiki/Config#food-properties)   |
 | Food events       |
 | Add a recipe      |
 | Shaped recipes    |
@@ -127,3 +127,5 @@ I, personally, just set them in order of creation, which means that I'll leave t
 # Food Properties
 
 After your food's skeleton is added, there is a ton of other properties you can add to make your food even more unique. This includes adding Lore, potion effects, and setting commands to run when a food is eaten.
+
+## Set your food's Lore
