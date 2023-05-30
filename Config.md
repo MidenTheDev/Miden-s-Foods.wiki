@@ -14,6 +14,16 @@ This page primarily serves the purpose of showing you how to add custom foods to
 
 # Adding a food
 
+| Contents              |
+| ------------------    |
+| Set your food's Base  |
+| Set your food's Name  |
+| Food events           |
+| Add a recipe          |
+| Shaped recipes        |
+| Shapeless recipes     |
+| Cooked recipes        |
+
 When adding a food using my plugin, you can either add one from scratch by just creating a new field under "Recipes" or modify one of the existing fooditems to match what you want. This guide goes over every detail and step for that first option.
 
 The first step to adding a custom food to the game using my plugin is to set up our config area. A blank recipe on in the config looks as such:
@@ -93,7 +103,7 @@ Recipes:
 
 The "None" option should also be used when you're intending to use a different plugin to handle crafting recipes rather than my plugin, which I honestly recommend doing.
 
-## Set your Hunger Fill and Saturation
+## Set your food's Hunger Fill and Saturation
 
 Last, we need to set our food's Hunger Fill and Saturation values. Both of these values are numbers ranging from 1-20, but are slightly different. Hunger-Fill represents the amount of hunger the food actually fills on your hunger bar, where 1 is equal to a half of a hunger thing. Bread, which replenishes 2 and a half hunger bars would have a value of 5 here.
 The vanilla values can be found on the minecraft wiki or in the hungervalues.yml file in your plugin's config folder.
