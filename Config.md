@@ -121,3 +121,92 @@ After your food's skeleton is added, there is a ton of other properties you can 
 
 ## Set your food's Lore
 
+When you want to add Lore to your fooditem in order to add a description, tooltips, or whatever you may want displayed when hovering over the item in the inventory, the plugin can do this easily. 
+
+The lore is handled as a string list, and supports however many lines of lore you want. Like the name, the lore also supports color codes. Here's what adding lore looks like in the config:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "None"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+If I wanted to add a second line of lore, it would look like this:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "None"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    - '&bline #2'
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+Now, when hovering over the fooditem in your inventory, the lore should be displayed. If your food has special effects, I'd recommend putting them here.
+
+## Set your food's effects
+
+Speaking of effects, one major way you may wish to make your foods special is by giving them effects when eaten. Golden apples are a great example of this in the base game. Having foods that give players buffs is a good way of keeping things fresh and interesting.
+
+Adding an effect to a food looks like this:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "None"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Effects:
+      REGENERATION:
+        Duration: 60
+        Amplifier: 0
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+Make a new field under your specific food item "Effects." Within that field, make _another_ new field with the exact potion effect type name you want, which can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html). 
+
+In there, add 2 options, Duration and Amplifier. The duration is the duration in ticks, and there's 20 ticks per second on 99% of servers. The amplifier is the potion's "level" minus one, so poison 2 would have an amplifier of 1.
+
+The given example adds a short, 3 second regeneration effect to our toast.
+
+If you wanted to add more effects to your food, you simply add more fields under the "Effects" field, like so:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "None"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Effects:
+      REGENERATION:
+        Duration: 60
+        Amplifier: 0
+      CONFUSION:
+        Duration: 40
+        Amplifier: 0
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+This example adds 2 seconds of nausea to our toast on top of the 3 second regeneration.
+
+## Set your food's commands
+
