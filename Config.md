@@ -1,28 +1,9 @@
 See contents below to navigate this page.
 This page primarily serves the purpose of showing you how to add custom foods to the plugins
 
-| Contents          |
-| ------------------|
-| [Adding a food](https://github.com/MidenTheDev/Miden-s-Foods/wiki/Config#adding-a-food)     |
-| [Food Properties](https://github.com/MidenTheDev/Miden-s-Foods/wiki/Config#food-properties)   |
-| Food events       |
-| Add a recipe      |
-| Shaped recipes    |
-| Shapeless recipes |
-| Cooked recipes    |
-
 
 # Adding a food
 
-| Contents              |
-| ------------------    |
-| Set your food's Base  |
-| Set your food's Name  |
-| Food events           |
-| Add a recipe          |
-| Shaped recipes        |
-| Shapeless recipes     |
-| Cooked recipes        |
 
 When adding a food using my plugin, you can either add one from scratch by just creating a new field under "Recipes" or modify one of the existing fooditems to match what you want. This guide goes over every detail and step for that first option.
 
@@ -139,3 +120,4 @@ I, personally, just set them in order of creation, which means that I'll leave t
 After your food's skeleton is added, there is a ton of other properties you can add to make your food even more unique. This includes adding Lore, potion effects, and setting commands to run when a food is eaten.
 
 ## Set your food's Lore
+
