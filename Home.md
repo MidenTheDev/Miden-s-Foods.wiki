@@ -5,7 +5,7 @@ Here you will find documentation on how to use the plugin, including adding your
 
 # Installation
 
-The plugin can be installed by simply downloading the midensfoods.jar file from either github or the spigot page and putting it in your server's "plugins" folder. The plugin has zero dependencies, and should run off the bat.
+The plugin can be installed by simply downloading the midensfoods.jar file from either github or the spigot page and putting it in your server's "plugins" folder. The plugin has zero dependencies, and should run right away.
 
 In the event that I stop maintaining the plugin, it should continue to work on the latest versions of the game as I've deliberately avoided using NMS at all costs.
 
