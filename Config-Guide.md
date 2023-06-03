@@ -210,3 +210,41 @@ This example adds 2 seconds of nausea to our toast on top of the 3 second regene
 
 ## Set your food's commands
 
+Another extremely important feature of the plugin is running commands when a food is eaten. This is very useful if you have something very specific you want to happen when the food is eaten that the plugin doesn't natively support. For example, if you want someone to earn money from eating the food, this is how you would do that.
+
+Adding commands looks like this:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "None"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Commands:
+      - eco give %player% 10
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+You can use %player% as a placeholder for the player's username who ate the food. You can add as many commands as you like, and adding more is as easy as just adding another line:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "None"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Commands:
+      - eco give %player% 10
+      - msg %player% You've earned $10!
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+All commands are executed at the console level, so keep this in mind. 
