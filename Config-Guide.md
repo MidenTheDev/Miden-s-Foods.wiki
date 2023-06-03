@@ -247,3 +247,15 @@ Recipes:
 ```
 
 All commands are executed at the console level, so keep this in mind. 
+
+# Food Recipes
+
+Now that your food is customized to your liking, we're going to set up the recipe so that players can obtain the food in-game. 
+
+I always recommend using a separate plugin to handle recipes, like Wolfyscript's Custom Crafing or Craftenhance, but the plugin alone should be able to handle most, if not all of your custom recipe needs.
+
+The type of crafting recipe your food has is determined by the "Type" field from earlier. See the relevant section above under "Adding a food"
+
+## Shapeless Recipes
+
+The simplest recipe to add is a shapeless recipe
