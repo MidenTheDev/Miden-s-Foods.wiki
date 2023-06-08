@@ -258,4 +258,29 @@ The type of crafting recipe your food has is determined by the "Type" field from
 
 ## Shapeless Recipes
 
-The simplest recipe to add is a shapeless recipe
+The simplest recipe to add is a shapeless recipe. Shapeless recipes are crafting table or inventory crafting recipes that don't have a specific shape, just ingredients. Adding such a recipe to our food looks like this:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Type: "Shapeless"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Ingredients:
+      BREAD: 1
+      BLAZE_POWDER: 1
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+Here, we've done a few things. First, we set the "type" field to "Shapeless." Then, we add a new field titled "Ingredients" to show what ingredients the recipe will consume. Each field under this is the in game item ID, followed by the amount. 
+
+The amounts have a maximum of 9 to fit in a crafting table and 4 to fit in the inventory crafting window.
+
+With this, you'll now be able to craft our toast by putting a piece of bread in a crafting table with a bit of blaze powder.
+
+## Shaped Recipes
+
