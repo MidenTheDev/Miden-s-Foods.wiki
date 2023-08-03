@@ -12,7 +12,7 @@ The first step to adding a custom food to the game using my plugin is to set up 
 Recipes:
   RECIPE_NAME:
     Name: ""
-    Type: ""
+    Recipe-Type: ""
     Base: ""
     Hunger-Fill: 0
     Saturation: 0
@@ -35,7 +35,7 @@ For our purposes, we will be adding _Toast_ to the game, and I'm going to set it
 Recipes:
   Toast:
     Name: ""
-    Type: ""
+    Recipe-Type: ""
     Base: "BREAD"
     Hunger-Fill: 0
     Saturation: 0
@@ -55,7 +55,7 @@ The name of the food is what the player would see as if they had set the name of
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: ""
+    Recipe-Type: ""
     Base: "BREAD"
     Hunger-Fill: 0
     Saturation: 0
@@ -66,7 +66,7 @@ If you wanted the color to be white and unformatted, like an item from the vanil
 
 ## Set your food's Type
 
-The "type" field for every custom food represents Recipe Type. This can be set to any of the following values: _Shaped_, _Shapeless_, _Furnace_, _Smoker_, _Campfire_, or _None_.
+The "Recipe-Type" field for every custom food represents Recipe Type. This can be set to any of the following values: _Shaped_, _Shapeless_, _Furnace_, _Smoker_, _Campfire_, or _None_.
 
 Each of these options leads to different types of recipes for the items, each of which are explained further down. See the corresponding categories for _Shaped_ and _Shapeless_ and see the _Cooked Recipes_ category Furnace, Smoker, and Campfire. For now, I'll set the Type to "None," which means no recipe.
 
@@ -74,7 +74,7 @@ Each of these options leads to different types of recipes for the items, each of
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Hunger-Fill: 0
     Saturation: 0
@@ -97,7 +97,7 @@ Since I want my recipe to feed just a bit more than plain bread, I'll set my hun
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Hunger-Fill: 6
     Saturation: 6.5
@@ -128,7 +128,7 @@ The lore is handled as a string list, and supports however many lines of lore yo
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
@@ -143,7 +143,7 @@ If I wanted to add a second line of lore, it would look like this:
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
@@ -164,7 +164,7 @@ Adding an effect to a food looks like this:
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
@@ -189,7 +189,7 @@ If you wanted to add more effects to your food, you simply add more fields under
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
@@ -217,7 +217,7 @@ Adding commands looks like this:
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
@@ -234,7 +234,7 @@ You can use %player% as a placeholder for the player's username who ate the food
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "None"
+    Recipe-Type: "None"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
@@ -254,7 +254,7 @@ Now that your food is customized to your liking, we're going to set up the recip
 
 I always recommend using a separate plugin to handle recipes, like Wolfyscript's Custom Crafing or Craftenhance, but the plugin alone should be able to handle most, if not all of your custom recipe needs.
 
-The type of crafting recipe your food has is determined by the "Type" field from earlier. See the relevant section above under "Adding a food"
+The type of crafting recipe your food has is determined by the "Recipe-Type" field from earlier. See the relevant section above under "Adding a food"
 
 ## Shapeless Recipes
 
@@ -264,19 +264,20 @@ The simplest recipe to add is a shapeless recipe. Shapeless recipes are crafting
 Recipes:
   Toast:
     Name: "&6Toast"
-    Type: "Shapeless"
+    Recipe-Type: "Shapeless"
     Base: "BREAD"
     Lore:
     - '&bmmm... toasty'
-    Ingredients:
-      BREAD: 1
-      BLAZE_POWDER: 1
+    Recipe:
+      Ingredients:
+        BREAD: 1
+        BLAZE_POWDER: 1
     Hunger-Fill: 6
     Saturation: 6.5
     Id: 1
 ```
 
-Here, we've done a few things. First, we set the "type" field to "Shapeless." Then, we add a new field titled "Ingredients" to show what ingredients the recipe will consume. Each field under this is the in game item ID, followed by the amount. 
+Here, we've done a few things. First, we set the "Recipe-Type" field to "Shapeless." Then, we add a new field titled "Ingredients" to show what ingredients the recipe will consume. Each field under this is the in game item ID, followed by the amount. 
 
 The amounts have a maximum of 9 to fit in a crafting table and 4 to fit in the inventory crafting window.
 
@@ -284,3 +285,79 @@ With this, you'll now be able to craft our toast by putting a piece of bread in 
 
 ## Shaped Recipes
 
+The most common recipe you may be adding is shaped recipes. These are recipes which have a specific defined shape in the crafting table (like cake), and account for most of the recipes in the game. Here's what this looks like in your config:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Recipe-Type: "Shaped"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Recipe:
+      TableLine1: " F "
+      TableLine2: " L "
+      TableLine3: " B "
+      LetterKeys:
+        B: "BREAD"
+        L: "LAVA_BUCKET"
+        F: "FURNACE"
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+What we've done is set the "Type" field to "Shaped," to indicate that the recipe type is now a shaped recipe. Then, we add the three TableLine fields. Each of these should have a string with 3 characters in it, where Line 1 indicates the top row of the crafting table, 2 the middle row, and 3 the bottom row.
+
+When filling in your Table Lines, put a space where you want there to be an empty space in the crafting grid, and put a letter for every different material.
+
+Once your letters are picked out, make the LetterKeys field and under that field, make new fields corresponding with the letters you selected prior. These fields should contain a string matching the Material you want that letter to represent in your recipe.
+
+## Furnace, Smoker, Campfire, and Blast Furnace
+
+All four of these recipe types follow the exact same format, the only difference is the "Recipe-Type" field, which will say Campfire, Smoker, Campfire, or Blast Furnace (with the space) depending on which recipe type you want.
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Recipe-Type: "Furnace"
+    # Can also be "Smoker," "Campfire," or "Blast Furnace"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Recipe:
+      Ingredient: "Bread"
+      Cook-Time: 100
+      Experience: 5
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+For these recipes, all you need to set is an Ingredient to be cooked in the cooking recipe, the amount of time in Ticks that the recipe will take, and the amount of Experience gained for making the recipe. Quite simple.
+
+## Setting an amount.
+
+You also have to ability to customize the amount produced by a recipe. Say, when you cook your bread to make toast, you want it to produce 2 pieces of toast. This is how you would do that:
+
+```
+Recipes:
+  Toast:
+    Name: "&6Toast"
+    Recipe-Type: "Furnace"
+    Base: "BREAD"
+    Lore:
+    - '&bmmm... toasty'
+    Recipe:
+      Ingredient: "Bread"
+      Cook-Time: 100
+      Experience: 5
+      Amount: 2
+    Hunger-Fill: 6
+    Saturation: 6.5
+    Id: 1
+```
+
+By adding the "Amount" field under the "Recipe" field in any food's recipe, my plugin will know to give the player that much of the food rather than the default 1.
