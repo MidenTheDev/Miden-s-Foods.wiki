@@ -1,5 +1,6 @@
 This page primarily serves the purpose of showing you how to add custom foods to the plugins
 
+DO NOTE: This guide is for the latest version of the plugin only. Expect inconsistencies if using an older version of the plugin, _especially_ versions before 1.0.
 
 # Adding a food
 
