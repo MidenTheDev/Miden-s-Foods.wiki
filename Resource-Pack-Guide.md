@@ -35,9 +35,10 @@ You can also find textures online on places like [Planet Minecraft](https://www.
 
 Once you have your textures, put them in the textures/item folder in your resource pack.
 
-# Base Item Model Files
+# Item Models
+## Base Item Model Files
 
-Use [This Tool](https://misode.github.io/assets/model/) to generate your overall Json files.
+Use [This Tool](https://misode.github.io/assets/model/) to generate your Json files.
 
 Under the "layer0:" area, set the item to your custom food's base item. (Like "minecraft:item/bread")
 At the bottom, add an Override. Set the "Predicate" to "Custom Model Data," click + "+" button, then set the number to your custom food's ID
@@ -47,4 +48,21 @@ If you have multiple custom foods with the same base item, repeat the above step
 
 Save this file, and set it's name to the food's base item (such as bread.json or dried_kelp.json).
 
-# Custom Item Model Files
+## Custom Item Model Files
+
+The last step to getting your food working.
+Use [This Tool](https://misode.github.io/assets/model/) (The same tool from the Base Item Model Files section)
+
+There's only two steps for this part:
+1. Set the "layer0" section to your food's texture name (like "minecraft:item/toast")
+2. Export the file, and set it's name to the food's custom item name  (such as toast.json). **Make sure that this is the same as the "yourcustomfoodname" from the Base Item model file**
+
+Once youve done this, put this file in your models/item folder in your resource pack.
+
+# Wrapping up
+
+Once you've completed all of the above steps, you should have a completed and functional resource pack for your custom foods. Simply turn your folder into a .zip file, and you can redistribute it to your players however you see fit (I recommend using the [server resource pack](https://nodecraft.com/support/games/minecraft/adding-a-resource-pack-to-a-minecraft-server#h-size-limit-ddb45e5d2a) function of your server)
+
+For organization purposes, you can create new folders named (almost) anything you like in your models/item and textures/item folders, and put ONLY your custom textures/models in these folders. If you do this, you'll have to go back into your model files (such as bread.json and toast.json) and update the file paths to match the new folders that they're in (Such as "minecraft:/item/foods/toast" if your new folder is called "foods").
+
+An example resource pack (provided by F604 in the discord server) can be found [here](https://cdn.discordapp.com/attachments/1126285785126154291/1190101272263671838/customtextures.zip?ex=65f3a1ae&is=65e12cae&hm=0ed1e074cb439bda85b75113fc4b4b941c7a66bfe131fa4b453f4f066ef382fe&) or in the Discord server.
