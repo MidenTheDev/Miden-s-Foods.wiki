@@ -8,3 +8,12 @@ The first step is to create your basic empty resource pack.
 Make a new folder, and name the folder what you want to name your resource pack.
 Next, use [this tool](https://misode.github.io/pack-mcmeta/) to generate a pack.mcmeta file.
 Below is a table of versions and pack formats, be sure to use the right format for your version of Minecraft:
+| Version       | Pack Format   |
+| ------------- | ------------- |
+| 1.20.3-1.20.4 | 22            |
+| 1.20.2        | 18            |
+| 1.20.0-1.20.1 | 15            |
+| 1.19.4        | 12            |
+| 1.29.0-1.19.3 | 10            |
+| 1.18.2        | 9            |
+Formats for older versions can easily be found online, just keep in mind the plugin only works on 1.14 and above.
